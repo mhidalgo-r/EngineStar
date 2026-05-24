@@ -1,0 +1,3 @@
+/Users/mauriciohidalgo/Documents/Game_Engine/Engine/build/CMakeFiles/EngineStar.dir
+/Users/mauriciohidalgo/Documents/Game_Engine/Engine/build/CMakeFiles/edit_cache.dir
+/Users/mauriciohidalgo/Documents/Game_Engine/Engine/build/CMakeFiles/rebuild_cache.dir

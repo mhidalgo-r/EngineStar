@@ -1,0 +1,8 @@
+# ninja log v7
+2	370	1779603054692386300	CMakeFiles/EngineStar.dir/src/main.cpp.o	f66c1d76c9ec1fff
+372	452	1779603055062471773	EngineStar	699767fd36214c5c
+2	253	1779609338003356427	CMakeFiles/EngineStar.dir/src/main.cpp.o	29366570ef6dd3b1
+2	372	1779609338003573473	CMakeFiles/EngineStar.dir/src/core/Application.cpp.o	f6f14aca0147ca3f
+372	456	1779609338372976875	EngineStar	bf60555bebfc1827
+5	386	1779641945188803658	CMakeFiles/EngineStar.dir/src/core/Application.cpp.o	f6f14aca0147ca3f
+386	475	1779641945569842946	EngineStar	bf60555bebfc1827
