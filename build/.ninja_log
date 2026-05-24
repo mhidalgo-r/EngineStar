@@ -1,8 +1,9 @@
 # ninja log v7
-2	370	1779603054692386300	CMakeFiles/EngineStar.dir/src/main.cpp.o	f66c1d76c9ec1fff
-372	452	1779603055062471773	EngineStar	699767fd36214c5c
 2	253	1779609338003356427	CMakeFiles/EngineStar.dir/src/main.cpp.o	29366570ef6dd3b1
-2	372	1779609338003573473	CMakeFiles/EngineStar.dir/src/core/Application.cpp.o	f6f14aca0147ca3f
-372	456	1779609338372976875	EngineStar	bf60555bebfc1827
-5	386	1779641945188803658	CMakeFiles/EngineStar.dir/src/core/Application.cpp.o	f6f14aca0147ca3f
 386	475	1779641945569842946	EngineStar	bf60555bebfc1827
+5	386	1779641945188803658	CMakeFiles/EngineStar.dir/src/core/Application.cpp.o	f6f14aca0147ca3f
+1	98	1779645005842987085	build.ninja	828f5e334c49ddc0
+1	98	1779645005842987085	/Users/mauriciohidalgo/Documents/Game_Engine/Engine/build/cmake_install.cmake	828f5e334c49ddc0
+2	269	1779645005851626149	CMakeFiles/EngineStar.dir/src/core/InputManager.cpp.o	42d05cbaf0eb3c9d
+2	389	1779645005851409903	CMakeFiles/EngineStar.dir/src/core/Application.cpp.o	f6f14aca0147ca3f
+389	482	1779645006237982115	EngineStar	6434a8d83dc92c8f

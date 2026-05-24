@@ -11,6 +11,7 @@ find_package(SDL2 CONFIG REQUIRED)
 add_executable(EngineStar
     src/main.cpp
     src/core/Application.cpp
+    src/core/InputManager.cpp
 )
 
 target_include_directories(EngineStar PRIVATE
