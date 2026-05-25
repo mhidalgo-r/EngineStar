@@ -231,6 +231,9 @@ EngineStar_IS_TOP_LEVEL:STATIC=ON
 //Value Computed by CMake
 EngineStar_SOURCE_DIR:STATIC=/Users/mauriciohidalgo/Documents/Game_Engine/Engine
 
+//The directory containing a CMake configuration file for GLEW.
+GLEW_DIR:PATH=/Users/mauriciohidalgo/Documents/Game_Engine/tools/vcpkg/installed/arm64-osx/share/glew
+
 //The directory containing a CMake configuration file for SDL2.
 SDL2_DIR:PATH=/Users/mauriciohidalgo/Documents/Game_Engine/tools/vcpkg/installed/arm64-osx/share/sdl2
 

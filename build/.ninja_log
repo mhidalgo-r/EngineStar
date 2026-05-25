@@ -1,10 +1,17 @@
 # ninja log v7
 2	363	1779647678117473605	CMakeFiles/EngineStar.dir/src/main.cpp.o	29366570ef6dd3b1
-366	465	1779693500955696519	EngineStar	3050f6aa5b353407
-6	448	1779664928286247702	CMakeFiles/EngineStar.dir/src/core/Application.cpp.o	f6f14aca0147ca3f
-1	98	1779693739203542299	build.ninja	828f5e334c49ddc0
-1	98	1779693739203125668	/Users/mauriciohidalgo/Documents/Game_Engine/Engine/build/cmake_install.cmake	828f5e334c49ddc0
+411	496	1779694556649258952	EngineStar	3050f6aa5b353407
+3	411	1779694556241896589	CMakeFiles/EngineStar.dir/src/core/Application.cpp.o	f6f14aca0147ca3f
+1	98	1779695882247229345	build.ninja	828f5e334c49ddc0
+1	98	1779695882246821301	/Users/mauriciohidalgo/Documents/Game_Engine/Engine/build/cmake_install.cmake	828f5e334c49ddc0
 2	269	1779645005851626149	CMakeFiles/EngineStar.dir/src/core/InputManager.cpp.o	42d05cbaf0eb3c9d
 3	366	1779693500592452153	CMakeFiles/EngineStar.dir/src/core/Camera.cpp.o	4f2f8fa53badcd3a
-3	411	1779694556241896589	CMakeFiles/EngineStar.dir/src/core/Application.cpp.o	f6f14aca0147ca3f
-411	496	1779694556649258952	EngineStar	3050f6aa5b353407
+3	315	1779695882260249394	CMakeFiles/EngineStar.dir/src/core/InputManager.cpp.o	a1c23e876109752e
+2	436	1779695882259920683	CMakeFiles/EngineStar.dir/src/main.cpp.o	842a68ba5a31f1e0
+3	441	1779695882260366311	CMakeFiles/EngineStar.dir/src/core/Camera.cpp.o	9e19caff6fc18b5c
+3	491	1779695882260583354	CMakeFiles/EngineStar.dir/src/core/Shader.cpp.o	438976218b60f0b5
+3	521	1779695882260129434	CMakeFiles/EngineStar.dir/src/core/Application.cpp.o	6c9c53f13a392d07
+4	378	1779695974653362505	CMakeFiles/EngineStar.dir/src/main.cpp.o	842a68ba5a31f1e0
+5	446	1779695974653869759	CMakeFiles/EngineStar.dir/src/core/Renderer.cpp.o	60eb126939834548
+4	459	1779695974653694341	CMakeFiles/EngineStar.dir/src/core/Application.cpp.o	6c9c53f13a392d07
+459	553	1779695975108509987	EngineStar	3de4cfe021f28214

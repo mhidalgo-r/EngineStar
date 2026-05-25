@@ -3029,3 +3029,134 @@ events:
         - "/Network/Library/Frameworks"
         - "/System/Library/Frameworks"
 ...
+
+---
+events:
+  -
+    kind: "find_package-v1"
+    backtrace:
+      - "/Users/mauriciohidalgo/Documents/Game_Engine/tools/vcpkg/installed/arm64-osx/share/glew/vcpkg-cmake-wrapper.cmake:2 (_find_package)"
+      - "/Users/mauriciohidalgo/Documents/Game_Engine/tools/vcpkg/scripts/buildsystems/vcpkg.cmake:864 (include)"
+      - "CMakeLists.txt:11 (find_package)"
+    name: "GLEW"
+    configs:
+      -
+        filename: "GLEW.cps"
+        kind: "cps"
+      -
+        filename: "glew.cps"
+        kind: "cps"
+      -
+        filename: "GLEWConfig.cmake"
+        kind: "cmake"
+      -
+        filename: "glew-config.cmake"
+        kind: "cmake"
+    version_request:
+      exact: false
+    settings:
+      required: "optional"
+      quiet: false
+      global: false
+      policy_scope: true
+      bypass_provider: false
+      names:
+        - "GLEW"
+      path_suffixes:
+        - ""
+      paths:
+        CMAKE_FIND_USE_CMAKE_PATH: true
+        CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+        CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+        CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+        CMAKE_FIND_USE_INSTALL_PREFIX: true
+        CMAKE_FIND_USE_PACKAGE_ROOT_PATH: true
+        CMAKE_FIND_USE_CMAKE_PACKAGE_REGISTRY: true
+        CMAKE_FIND_USE_SYSTEM_PACKAGE_REGISTRY: true
+        CMAKE_FIND_ROOT_PATH_MODE: "BOTH"
+    candidates:
+      -
+        path: "/Users/mauriciohidalgo/Documents/Game_Engine/tools/vcpkg/installed/arm64-osx/GLEWConfig.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/Users/mauriciohidalgo/Documents/Game_Engine/tools/vcpkg/installed/arm64-osx/glew-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/Users/mauriciohidalgo/Documents/Game_Engine/tools/vcpkg/installed/arm64-osx/lib64/cps/GLEW.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "/Users/mauriciohidalgo/Documents/Game_Engine/tools/vcpkg/installed/arm64-osx/lib64/cps/glew.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "/Users/mauriciohidalgo/Documents/Game_Engine/tools/vcpkg/installed/arm64-osx/lib/cps/GLEW.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "/Users/mauriciohidalgo/Documents/Game_Engine/tools/vcpkg/installed/arm64-osx/lib/cps/glew.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "/Users/mauriciohidalgo/Documents/Game_Engine/tools/vcpkg/installed/arm64-osx/share/cps/GLEW.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "/Users/mauriciohidalgo/Documents/Game_Engine/tools/vcpkg/installed/arm64-osx/share/cps/glew.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "/Users/mauriciohidalgo/Documents/Game_Engine/tools/vcpkg/installed/arm64-osx/share/glew/GLEWConfig.cmake"
+        mode: "config"
+        reason: "no_exist"
+    found:
+      path: "/Users/mauriciohidalgo/Documents/Game_Engine/tools/vcpkg/installed/arm64-osx/share/glew/glew-config.cmake"
+      mode: "config"
+      version: ""
+    search_context:
+      CMAKE_PREFIX_PATH:
+        - "/Users/mauriciohidalgo/Documents/Game_Engine/tools/vcpkg/installed/arm64-osx"
+        - "/Users/mauriciohidalgo/Documents/Game_Engine/tools/vcpkg/installed/arm64-osx/debug"
+      ENV{PATH}:
+        - "/opt/homebrew/Caskroom/miniconda/base/condabin"
+        - "/opt/homebrew/bin"
+        - "/opt/homebrew/sbin"
+        - "/usr/local/bin"
+        - "/System/Cryptexes/App/usr/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/usr/sbin"
+        - "/sbin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
+        - "/pkg/env/global/bin"
+        - "/Library/Apple/usr/bin"
+      CMAKE_INSTALL_PREFIX: "/usr/local"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr"
+        - "/opt/homebrew"
+        - "/usr/local"
+        - "/usr"
+        - "/"
+        - "/opt/homebrew"
+        - "/usr/local"
+        - "/usr/X11R6"
+        - "/usr/pkg"
+        - "/opt"
+        - "/sw"
+        - "/opt/local"
+      CMAKE_FIND_ROOT_PATH: "/Users/mauriciohidalgo/Documents/Game_Engine/tools/vcpkg/installed/arm64-osx;/Users/mauriciohidalgo/Documents/Game_Engine/tools/vcpkg/installed/arm64-osx/debug"
+      CMAKE_SYSTEM_FRAMEWORK_PATH:
+        - "~/Library/Frameworks"
+        - "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/Library/Frameworks"
+        - "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/Network/Library/Frameworks"
+        - "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks"
+        - "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks"
+        - "/Applications/Xcode.app/Contents/Developer/Library/Frameworks"
+        - "/Library/Frameworks"
+        - "/Network/Library/Frameworks"
+        - "/System/Library/Frameworks"
+...
