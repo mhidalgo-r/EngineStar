@@ -1,5 +1,6 @@
 #pragma once
 
+#include "Camera.hpp"
 #include <SDL2/SDL.h>
 #include <string>
 #include <cstdint>
@@ -40,6 +41,8 @@ private:
     std::string  m_title;
     int          m_width;
     int          m_height;
+
+    Camera m_camera { glm::vec3(0.0f, 1.7f, 3.0f) };
 };
 
 } // namespace ES
