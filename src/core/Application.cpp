@@ -5,6 +5,7 @@
 #include <sstream>
 #include <iomanip>
 
+
 namespace ES
 {
 
@@ -23,7 +24,7 @@ namespace ES
             SDL_WINDOWPOS_CENTERED,
             m_width,
             m_height,
-            SDL_WINDOW_SHOWN);
+            SDL_WINDOW_SHOWN | SDL_WINDOW_OPENGL);
 
         if (!m_window)
         {
@@ -33,7 +34,7 @@ namespace ES
 
         // Activar mouse capture para modo FPS
         InputManager::get().setMouseCapture(true);
-
+        m_renderer.init(m_window, m_width, m_height);
         m_running = true;
         std::cout << "[ES] Application iniciada: " << m_title
                   << " (" << m_width << "x" << m_height << ")\n";
@@ -143,11 +144,17 @@ namespace ES
     {
 
         m_camera.update(deltaTime);
+
+        
     }
 
     void Application::render()
     {
-        SDL_Delay(16);
+        m_renderer.beginFrame();
+        m_renderer.drawCube({  0.0f, 0.0f, -3.0f }, { 1.0f, 1.0f, 1.0f }, { 1.0f, 0.3f, 0.2f }, m_camera);
+        m_renderer.drawCube({  2.5f, 0.0f, -5.0f }, { 1.5f, 1.5f, 1.5f }, { 0.2f, 0.8f, 0.4f }, m_camera);
+        m_renderer.drawCube({ -2.5f, 0.0f, -4.0f }, { 0.8f, 2.0f, 0.8f }, { 0.2f, 0.5f, 1.0f }, m_camera);
+        m_renderer.endFrame();
     }
 
     void Application::quit()
